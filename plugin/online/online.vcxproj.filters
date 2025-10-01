@@ -1,0 +1,102 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="其他">
+      <UniqueIdentifier>{b8c45fea-e1c6-44ee-99b6-88f5943a3f3f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="hpsocket">
+      <UniqueIdentifier>{5827fb2a-b9a0-40cd-aa1e-45a4de453e55}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="管理">
+      <UniqueIdentifier>{a6035f74-71cb-4c51-bf6f-d9f6a38a1247}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="pch.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="KernelManager.h">
+      <Filter>管理</Filter>
+    </ClInclude>
+    <ClInclude Include="framework.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Public.h">
+      <Filter>其他</Filter>
+    </ClInclude>
+    <ClInclude Include="login.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="loop.h">
+      <Filter>其他</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\common\macros.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="MemoryModule.h">
+      <Filter>管理</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\Buffer.h">
+      <Filter>hpsocket</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\Manager.h">
+      <Filter>hpsocket</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\TcpSocket.h">
+      <Filter>hpsocket</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\RegEditEx.h">
+      <Filter>其他</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\until.h">
+      <Filter>其他</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="pch.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dllmain.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="KernelManager.cpp">
+      <Filter>管理</Filter>
+    </ClCompile>
+    <ClCompile Include="Public.cpp">
+      <Filter>其他</Filter>
+    </ClCompile>
+    <ClCompile Include="MemoryModule.cpp">
+      <Filter>管理</Filter>
+    </ClCompile>
+    <ClCompile Include="..\common\base64\base64.c">
+      <Filter>其他</Filter>
+    </ClCompile>
+    <ClCompile Include="..\common\Buffer.cpp">
+      <Filter>hpsocket</Filter>
+    </ClCompile>
+    <ClCompile Include="..\common\Manager.cpp">
+      <Filter>hpsocket</Filter>
+    </ClCompile>
+    <ClCompile Include="..\common\TcpSocket.cpp">
+      <Filter>hpsocket</Filter>
+    </ClCompile>
+    <ClCompile Include="..\common\RegEditEx.cpp">
+      <Filter>其他</Filter>
+    </ClCompile>
+    <ClCompile Include="..\common\until.cpp">
+      <Filter>其他</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
